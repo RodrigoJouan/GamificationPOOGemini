@@ -1,0 +1,4 @@
+com/saramago/gamification/service/AlunoServiceTest.class
+com/saramago/gamification/bdd/GamificacaoSteps.class
+com/saramago/gamification/service/GamificacaoServiceTest.class
+com/saramago/gamification/bdd/CucumberRunner.class
